@@ -1,0 +1,3 @@
+Monocraft v4.2.1, de Idrees Hassan (https://github.com/IdreesInc/Monocraft).
+Licencia: SIL Open Font License 1.1 (https://openfontlicense.org).
+Es una fuente libre inspirada en la letra de Minecraft; no es la fuente original de Mojang.
